@@ -8,8 +8,8 @@ import Rodape from './src/Rodape';
 function App() {
   let logo1 = require('./img/logo1.jpg');
 
-  let autorNovo = "Guilherme Trombini de Castro";
-  let dataNova = "21/04/2026";
+  let autorNovo = "Lívia Conti Ferreira";
+  let dataNova = "23/04/2026";
 
   return (
     <View style={estilos.fundo}>
